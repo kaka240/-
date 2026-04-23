@@ -1,0 +1,36 @@
+# System files
+.DS_Store
+.CFUserTextEncoding
+
+# Shell & personal
+.zsh_history
+.zsh_sessions/
+.zprofile
+.zshrc
+.zshrc.save
+
+# Applications
+Applications/
+Desktop/
+Documents/
+Downloads/
+Library/
+Movies/
+Music/
+Pictures/
+Public/
+.Trash/
+
+# Configs
+.npm/
+.npmrc
+.claude/
+.claude.json
+.huozhongvpn/
+Old_Homebrew/
+PyCharmMiscProject/
+
+# Other personal files
+Python函数知识点整理.txt
+math_model_B_independent.html
+math_model_Q2Q3_paper.html
